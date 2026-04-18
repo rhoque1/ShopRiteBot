@@ -1,0 +1,16 @@
+{
+  "store_id": "573",
+  "store_url": "https://www.shoprite.com/sm/pickup/rsid/573",
+  "email": {
+    "enabled": false,
+    "sender_email": "your_gmail@gmail.com",
+    "sender_password": "your_app_password_here",
+    "recipient_email": "recipient@gmail.com"
+  },
+  "items": [
+    {
+      "keyword": "chicken wings",
+      "target_price": 5.00
+    }
+  ]
+}

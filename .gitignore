@@ -1,0 +1,24 @@
+# Database
+prices.db
+
+# Screenshots
+*.png
+
+# Output files
+chicken_wings_data.json
+chicken_wings_prices.txt
+price_output.txt
+
+# Credentials (never commit these)
+shopping_list.json
+
+# Legacy file
+bot2.py
+chromedriver.exe
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
